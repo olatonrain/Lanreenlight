@@ -28,6 +28,11 @@ const SERVICES: ServiceItem[] = [
         iconClass: 'fa-chart-line',
         iconColorClass: 'text-brand-accent',
         description: 'Forex trading bots and algorithmic trading systems — MT5 Expert Advisors (EAs), crypto trading bots, and prop firm challenge automation for consistent returns.'
+    },
+    {
+        iconClass: 'fa-handshake',
+        iconColorClass: 'text-brand-accent',
+        description: 'Digital marketing and business development: prospecting, lead generation, full-funnel acquisition (SEO, paid media, cold email), GTM execution, and KPI-driven growth systems that turn traffic into closed revenue.'
     }
 ];
 
@@ -42,7 +47,7 @@ export const Expertise: React.FC = () => {
                     </FadeIn>
                     <FadeIn delay={200} direction="up">
                         <p className="text-gray-600 text-xl max-w-3xl font-light">
-                            n8n automation, AI integration, web & app development, VPS infrastructure, trading bots, and crypto node operations — I design seamless systems that transform how businesses operate.
+                            n8n automation, AI integration, web & app development, VPS infrastructure, trading bots, crypto node operations, and digital marketing and business development: I design seamless systems that transform how businesses operate.
                         </p>
                     </FadeIn>
                 </div>
@@ -59,9 +64,9 @@ export const Expertise: React.FC = () => {
                         </FadeIn>
                     ))}
 
-                    <FadeIn delay={SERVICES.length * 100}>
-                        <div className="bg-brand-secondary p-10 rounded-3xl border border-brand-border flex items-center h-full">
-                            <p className="text-brand-black font-serif italic text-xl leading-relaxed">
+                    <FadeIn delay={SERVICES.length * 100} className="md:col-span-2 lg:col-span-3">
+                        <div className="bg-brand-secondary p-10 rounded-3xl border border-brand-border flex items-center justify-center text-center h-full">
+                            <p className="text-brand-black font-serif italic text-xl leading-relaxed max-w-3xl">
                                 "My combination of clean architecture and API-first design reduces client development costs by 40-60% while improving system reliability."
                             </p>
                         </div>

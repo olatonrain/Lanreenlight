@@ -6,6 +6,12 @@ export interface CertificateEntry {
     url?: string;
 }
 
+export interface CapabilityPillar {
+    title: string;
+    icon: string;
+    items: string[];
+}
+
 export interface ProjectEntry {
     name: string;
     url?: string;
@@ -27,6 +33,7 @@ export interface PortfolioEntry {
     stats: { value: string; label: string }[];
     bio: string[];
     skills: { label: string; icon: string }[];
+    capabilityPillars: CapabilityPillar[];
     certificates: CertificateEntry[];
     certificateYears: string;
     certificateNote: string;
@@ -44,7 +51,11 @@ export interface PortfolioEntry {
 export const PORTFOLIO: PortfolioEntry = {
     name: 'Aro-Lambo Akeem O.',
     shortName: 'Lanre',
-    roles: ['AI Automation & Systems Engineer', 'SEO Specialist'],
+    roles: [
+        'AI Automation & Systems Engineer',
+        'Business Development & Digital Marketing',
+        'SEO Specialist',
+    ],
     videoUrl: 'https://drive.google.com/file/d/1ZgzXH2qEdrgrWLuBr1mdvoTYhnLTPRZs/view',
     portrait: '/portfolio-media/lanre-portrait.png',
     stats: [
@@ -55,16 +66,62 @@ export const PORTFOLIO: PortfolioEntry = {
     ],
     bio: [
         'I\'m Aro-Lambo Akeem O. — Lanre for short. I came to tech through science fiction and an electrical engineering degree at LASUSTECH, and paid my way through school working as a digital marketer for brands and companies.',
-        'That path never split. Over five years later, I understand both sides of a website: how it earns attention (SEO, content, digital campaigns) and how to build the systems that do the work automatically — n8n workflows, Python, VPS infrastructure.',
+        'That path never split. Over five years later, I understand both sides of a website: how it earns attention and clients (business development, SEO, content, digital campaigns) and how to build the systems that do the work automatically (n8n workflows, Python, VPS infrastructure).',
         'I run everything from a dedicated studio with a fast connection and 24/7 solar power, so the systems I build and manage don\'t sleep.',
     ],
     skills: [
         { label: 'AI Automation', icon: 'fa-diagram-project' },
-        { label: 'Digital Marketing', icon: 'fa-bullhorn' },
+        { label: 'Digital Marketing / Business Development', icon: 'fa-bullhorn' },
         { label: 'SEO/AEO/GEO expert', icon: 'fa-magnifying-glass' },
         { label: 'Web Design', icon: 'fa-pen-ruler' },
         { label: 'Cybersecurity basics', icon: 'fa-shield-halved' },
         { label: 'Leadership', icon: 'fa-people-group' },
+    ],
+    capabilityPillars: [
+        {
+            title: 'Business Development & GTM Systems',
+            icon: 'fa-handshake',
+            items: [
+                'Prospecting, Cold Calling & Direct Sales Outreach',
+                'Lead Generation & Client Acquisition Funnels',
+                'Client Pitching, Solution Scoping & Closing',
+                'Go-to-Market (GTM) Strategy & Execution',
+                'Client Relationship Management (CRM)',
+                'SOPs, KPI Reporting & Operational Playbooks',
+            ],
+        },
+        {
+            title: 'Digital Marketing & Growth',
+            icon: 'fa-bullhorn',
+            items: [
+                'Full-Funnel Marketing & Customer Acquisition',
+                'Paid Media (Meta, Google, TikTok & Snapchat Ads)',
+                'Audience Segmentation & ICP Research',
+                'Email & SMS Lifecycle Follow-Up Sequences',
+                'Conversion Rate (CRO) & CAC Optimization',
+                'KPI Tracking & Performance Reporting',
+            ],
+        },
+        {
+            title: 'SEO & Digital PR',
+            icon: 'fa-magnifying-glass',
+            items: [
+                'Technical, On-Page & Local SEO',
+                'Keyword Research & Competitive Strategy',
+                'SEO Content Strategy (GEO / AEO / AIO / SXO)',
+                'Digital PR, Link Building & Site Optimization',
+            ],
+        },
+        {
+            title: 'AI & Automation',
+            icon: 'fa-diagram-project',
+            items: [
+                'AI Agent Development & Workflow Automation (n8n)',
+                'RAG-Based Systems & AI-Assisted Research',
+                'Business Process Automation & Human-in-the-Loop Flows',
+                'Self-Hosted VPS & Cloud Infrastructure',
+            ],
+        },
     ],
     certificates: [
         { name: 'Google AI Professional Certificate', issuer: 'Credly', url: 'https://www.credly.com/badges/d88ba142-d8ca-414a-a4eb-22dc6cfad7fe/linked_in_profile' },

@@ -36,7 +36,7 @@
 
 ## Portfolio
 
-- [Portfolio](https://lanreenlight.com/portfolio): SEO case studies (Metrohyp.com, Fastryders), 17 verified certifications (Google AI, Meta, Claude API, SEO, cybersecurity), and press features in The Guardian, Vanguard, and Blueprint — [markdown](https://lanreenlight.com/portfolio.md)
+- [Portfolio](https://lanreenlight.com/portfolio): Business development, digital marketing, and GTM capabilities alongside SEO case studies (Metrohyp.com, Fastryders), 17 verified certifications (Google AI, Meta, Claude API, SEO, cybersecurity), and press features in The Guardian, Vanguard, and Blueprint — [markdown](https://lanreenlight.com/portfolio.md)
 
 ## About
 

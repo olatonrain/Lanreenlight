@@ -12,7 +12,7 @@ export const PortfolioPage: React.FC = () => {
         <div className="min-h-screen bg-brand-white">
             <Seo
                 title="Portfolio — SEO Case Studies & Verified Credentials | Lanre"
-                description="19 projects with receipts: 9 SEO case studies, 8 websites, AI automation systems, 17 verified certifications, and press features from Lanre — AI Automation & Systems Engineer."
+                description="Business development, digital marketing, and GTM systems alongside 9 SEO case studies, 8 websites, AI automation systems, 17 verified certifications, and press features from Lanre."
                 path="/portfolio"
                 jsonLd={[
                     profilePageSchema(
@@ -45,7 +45,7 @@ export const PortfolioPage: React.FC = () => {
                         {p.roles.join(' · ')}
                     </p>
                     <p className="text-lg md:text-xl text-gray-300 font-light max-w-2xl mb-10 leading-relaxed">
-                        Over five years of making websites rank — and building the automation systems that run them. The work, the credentials, and the results, all verified.
+                        Growth strategy, business development, and GTM execution paired with SEO and the automation systems that run them. The work, the credentials, and the results, all verified.
                     </p>
                     <div className="flex flex-wrap items-center gap-4 mb-12">
                         <a
@@ -113,6 +113,30 @@ export const PortfolioPage: React.FC = () => {
                             </div>
                         </FadeIn>
                     </div>
+                </div>
+
+                {/* Capability pillars from resume */}
+                <div className="grid md:grid-cols-2 gap-6 mt-12">
+                    {p.capabilityPillars.map((pillar, index) => (
+                        <FadeIn key={pillar.title} delay={index * 80}>
+                            <div className="h-full bg-white border border-brand-border rounded-3xl p-8 shadow-sm hover:border-brand-accent/40 transition-colors duration-300">
+                                <div className="flex items-center gap-4 mb-6">
+                                    <span className="w-10 h-10 rounded-xl bg-brand-black text-brand-accent flex items-center justify-center text-sm shrink-0">
+                                        <i className={`fa-solid ${pillar.icon}`} aria-hidden="true"></i>
+                                    </span>
+                                    <h3 className="text-xl font-serif font-medium text-brand-black">{pillar.title}</h3>
+                                </div>
+                                <ul className="space-y-2.5 text-gray-600 font-light">
+                                    {pillar.items.map(item => (
+                                        <li key={item} className="flex items-start gap-3">
+                                            <i className="fa-solid fa-check text-brand-accent text-xs mt-1.5 shrink-0" aria-hidden="true"></i>
+                                            <span>{item}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                        </FadeIn>
+                    ))}
                 </div>
             </section>
 
