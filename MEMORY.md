@@ -6,6 +6,41 @@ Newest entries first. See MEMORY_ARCHIVE.md for older sessions.
 
 ---
 
+## 2026-12-30 — Added Business Development & Digital Marketing to /portfolio and homepage Expertise (deployed)
+
+### Last Session
+2026-12-08 — MANTO spatial fashion showcase monorepo built
+
+### Done
+- Updated `data/portfolio.ts` with `CapabilityPillar` interface, added `Business Development & Digital Marketing` to `roles`, updated `bio[1]`, renamed skill chip to `Digital Marketing / Business Development`, and added 4 `capabilityPillars` (`Business Development & GTM Systems`, `Digital Marketing & Growth`, `SEO & Digital PR`, `AI & Automation`).
+- Updated `components/PortfolioPage.tsx` (kept `<Seo>` `title` unchanged for SEO stability, expanded `description` and hero subtitle, rendered 2-column capability pillars grid inside About section).
+- Updated `components/Expertise.tsx` (added 6th `SERVICES` card for digital marketing and business development, updated intro copy, spanned quote block across `md:col-span-2 lg:col-span-3` for balanced 3x2 grid).
+- Updated `public/llms.txt` `/portfolio` bullet (staged cleanly against `HEAD` to avoid pulling in uncommitted `/masterclass` changes).
+- Built locally (`npm run build`: 31 routes + `404.html` prerendered, exit 0), verified `dist/portfolio.html`, `dist/index.html`, and `dist/portfolio.md`.
+- Committed `bfd0d5e` and pushed to `origin main`. GitHub Actions deploy (`52726078352`) succeeded in 2m14s.
+
+### Verification (Live, 2026-12-30)
+- Googlebot-UA check on `https://lanreenlight.com/`: HTTP/2 200, `last-modified: Wed, 30 Dec 2026 09:58:56 GMT`, no unexpected `Set-Cookie`.
+- `https://lanreenlight.com/portfolio`: HTTP 200, unique `<title>`, self-canonical `https://lanreenlight.com/portfolio`, JSON-LD present, `noindex` count 0, new skill chip and pillar confirmed.
+- `https://lanreenlight.com/portfolio.md`: HTTP 200, contains `Business Development & GTM Systems`.
+- `https://lanreenlight.com/llms.txt`: updated `/portfolio` bullet live.
+- `https://lanreenlight.com/robots.txt`: permissive (all AI crawlers allowed), `Sitemap:` line present.
+- Soft-404 check (`/check-nonexistent-xyz`): HTTP 404.
+- Homepage `Expertise`: new card confirmed live (`count: 1`).
+- `node scripts/request-indexing.mjs`: Indexing API 0/31 registered (31 returned 200-but-NOT-registered, known behavior); Search Console sitemap resubmit returned `204`.
+
+### Decisions
+- Kept homepage `Hero`, `About`, `Partnership`, `Contact`, `Navbar`, and `<Seo>` title/schema untouched.
+- Excluded unrelated uncommitted working-tree changes (`/masterclass` files, `App.tsx`, `data/schema.ts`, `public/sitemap.xml`, etc.) from commit.
+
+### Next Steps
+- Optional: add Work Experience timeline, BD case studies, or publication links on `/portfolio` later if wanted.
+
+### Blockers & Open Questions
+- None.
+
+---
+
 ## 2026-11-01 — MT5 VPS Part 2 video recorded (23:34): package rebuilt to match the real recording
 
 ### Last Session
